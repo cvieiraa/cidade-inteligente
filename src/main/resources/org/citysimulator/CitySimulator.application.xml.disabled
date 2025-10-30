@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<applicationtype xmlns="http://www.activecomponents.org/jadex-application"
+                 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                 xsi:schemaLocation="http://www.activecomponents.org/jadex-application
+	                    http://www.activecomponents.org/jadex-application-${jadex_build_version}.xsd"
+                 name="CitySimulator" package="org.citysimulator">
+
+    <componenttypes>
+        <componenttype name="Car" filename="org/citysimulator/agents/car/SimpleCarAgent.class"/>
+        <componenttype name="TrafficLight" filename="org/citysimulator/agents/trafficlight/SimpleTrafficLightAgent.class"/>
+        <componenttype name="Pedestrian" filename="org/citysimulator/agents/pedestrian/SimplePedestrianAgent.class"/>
+    </componenttypes>
+
+    <configurations>
+        <configuration name="Small City">
+            <components>
+                <component type="Car" number="3"/>
+                <component type="TrafficLight" number="2"/>
+                <component type="Pedestrian" number="4"/>
+            </components>
+        </configuration>
+        <configuration name="Medium City">
+            <components>
+                <component type="Car" number="5"/>
+                <component type="TrafficLight" number="4"/>
+                <component type="Pedestrian" number="8"/>
+            </components>
+        </configuration>
+        <configuration name="Large City">
+            <components>
+                <component type="Car" number="10"/>
+                <component type="TrafficLight" number="6"/>
+                <component type="Pedestrian" number="15"/>
+            </components>
+        </configuration>
+        <configuration name="Minimal Test">
+            <components>
+                <component type="Car" number="1"/>
+                <component type="TrafficLight" number="1"/>
+                <component type="Pedestrian" number="1"/>
+            </components>
+        </configuration>
+    </configurations>
+
+</applicationtype>

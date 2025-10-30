@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<application xmlns="http://jadex.sourceforge.net/jadex"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://jadex.sourceforge.net/jadex
+		http://jadex.sourceforge.net/jadex-application-2.4.xsd"
+	name="CitySimulator" package="org.citysimulator">
+	
+	<imports>
+		<import>jadex.base.*</import>
+		<import>jadex.bridge.*</import>
+		<import>jadex.bridge.service.*</import>
+		<import>org.citysimulator.agents.*</import>
+	</imports>
+	
+	<componenttypes>
+		<componenttype name="TestAgent" 
+			filename="org/citysimulator/agents/TestAgent.class"/>
+	</componenttypes>
+	
+	<properties>
+		<property name="kernel.componentfactory.validate">false</property>
+	</properties>
+	
+	<applications>
+		<application name="default"
+			xmlns="http://jadex.sourceforge.net/jadex"
+			xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+			xsi:schemaLocation="http://jadex.sourceforge.net/jadex
+				http://jadex.sourceforge.net/jadex-application-2.4.xsd">
+			<components>
+				<component type="TestAgent" master="true"/>
+			</components>
+		</application>
+	</applications>
+	
+</application>
